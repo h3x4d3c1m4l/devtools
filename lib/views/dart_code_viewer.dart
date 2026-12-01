@@ -16,14 +16,18 @@ class DartCodeViewer extends StatelessWidget {
     Brightness brightness = MediaQuery.platformBrightnessOf(context);
     return CodeForge(
       initialText: code,
-      readOnly: true,
       language: langDart,
       editorTheme: brightness == Brightness.dark ? vs2015Theme : vsTheme,
-      enableMinimap: false,
-      textStyle: GoogleFonts.inconsolata(
-        fontSize: 16,
-        height: 1.20,
-        fontFeatures: [const FontFeature.enable('dlig')],
+      codeForgeFeatures: const CodeForgeFeatures(
+        readOnly: true,
+        enableMinimap: false,
+      ),
+      codeForgeStyling: CodeForgeStyling(
+        textStyle: GoogleFonts.inconsolata(
+          fontSize: 16,
+          height: 1.20,
+          fontFeatures: [const FontFeature.enable('dlig')],
+        ),
       ),
     );
   }
