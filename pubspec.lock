@@ -221,10 +221,10 @@ packages:
     dependency: "direct main"
     description:
       name: fluent_ui
-      sha256: "64ba322fea5236af10ed8f8dbdc9cff073159e07311e46788f65ee42b20f7ae5"
+      sha256: c7e08002197611535b182d981a88e51b89633e737d8ebbb60e004d162ab590f8
       url: "https://pub.dev"
     source: hosted
-    version: "4.18.1"
+    version: "4.18.2+1"
   flutter:
     dependency: "direct main"
     description: flutter
@@ -263,10 +263,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_mobx
-      sha256: d4bae30eba1fadc856e8904fd2151e229b2d1ea5fea3318955e59ef70c41294b
+      sha256: d5852ed2fc10858a065dfb250b8f881d4d7158e2f9b154ef1a86266e924a7c3a
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.0"
+    version: "2.4.1"
   flutter_secure_storage:
     dependency: "direct main"
     description:
@@ -337,10 +337,10 @@ packages:
     dependency: "direct main"
     description:
       name: go_router
-      sha256: "63582ac4bb8a81800633d3db895d1435adc3dfae5972da9830fb6cd21cd0b35a"
+      sha256: e6a22be350fee0b36b17cbb9f786fec804d314b9187149353877a575ef25ef2c
       url: "https://pub.dev"
     source: hosted
-    version: "18.1.5"
+    version: "18.2.1"
   google_fonts:
     dependency: "direct main"
     description:
@@ -377,10 +377,10 @@ packages:
     dependency: "direct main"
     description:
       name: http
-      sha256: "87721a4a50b19c7f1d49001e51409bddc46303966ce89a65af4f4e6004896412"
+      sha256: "79f17b885a65319586e991fd2a5adaf1cb5d42e2a5c284ed9eb214fb7fa0346c"
       url: "https://pub.dev"
     source: hosted
-    version: "1.6.0"
+    version: "1.7.0"
   http_multi_server:
     dependency: transitive
     description:
@@ -569,18 +569,18 @@ packages:
     dependency: "direct main"
     description:
       name: mobx
-      sha256: "0502582173bee95ef466cb1c5e9f0e87e5026f21f29e98318b67719fc63ffeaf"
+      sha256: "0164e362757a84e0fc60637a615fba6b9fadb0510fa643c95cc73f1d8cd67309"
       url: "https://pub.dev"
     source: hosted
-    version: "2.7.0"
+    version: "2.8.1"
   mobx_codegen:
     dependency: "direct dev"
     description:
       name: mobx_codegen
-      sha256: "7046aec3f07bf575dd65945ce6d40450c872a434b77148ac47a561d5f0ffe3ef"
+      sha256: "529ac323d61060be10601e34a15444328f4dc090a8c61108c283d38bb57dd551"
       url: "https://pub.dev"
     source: hosted
-    version: "2.8.0"
+    version: "2.8.1"
   nested:
     dependency: transitive
     description:
